@@ -7,7 +7,7 @@ VERSION = os.getenv("APP_VERSION", "1.0.0")
 
 @app.get("/version")
 async def get_version():
-    return {"version": VERSION}
+    return {"version": VERSION
 
 @app.get("/")
 async def root():
